@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+training files.zip
+
+static/uploads/
+static/output/
